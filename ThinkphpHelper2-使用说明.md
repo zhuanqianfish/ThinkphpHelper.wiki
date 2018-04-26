@@ -20,7 +20,7 @@
 7.使用“简易模型代码生成”，选中对应表，直接生成文件
 ![](http://tp5.me/tph2/template/asset/img/help/7.jpg)
 
-8.访问对应页面
+8.访问对应页面 如：http://tp5.me/aaa/admin/getList
 ![](http://tp5.me/tph2/template/asset/img/help/8.jpg)
 
 Enjoy it!
